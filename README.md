@@ -6,4 +6,4 @@ el APK
 y el .zip de el proyecto 
 
 igualmente queda aqui el link de el video de el sitema funcionando
-https://drive.google.com/file/d/1eYc9HCt2jLSSZD3HH6UOUUWTPYEmteOq/view?usp=drivesdk
+https://drive.google.com/drive/folders/1lTWr9TeKyHm_d2_SLBdWM3MO4x1Cw61e?usp=sharing
