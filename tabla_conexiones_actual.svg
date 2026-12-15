@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1740" viewBox="0 0 1600 1740">
+<rect width="1600" height="1740" fill="#f4f7fa"/>
+<g font-family="Arial, sans-serif" fill="#142f46">
+<text x="60" y="68" font-size="42" font-weight="bold">Tabla de conexiones · Arduino Uno</text>
+<text x="60" y="108" font-size="24">Versión actual con RFID, ultrasónico, servo y HC-05</text>
+<rect x="45" y="135" width="1510" height="1290" rx="14" fill="#fff" stroke="#b7c8d5" stroke-width="2"/>
+<path d="M45 150 Q45 135 60 135 H1540 Q1555 135 1555 150 V205 H45Z" fill="#17415e"/>
+<g fill="#fff" font-size="27" font-weight="bold"><text x="75" y="181">COMPONENTE</text><text x="420" y="181">PIN / CABLE</text><text x="810" y="181">CONECTAR A</text></g>
+<g stroke="#dce4ea" stroke-width="2"><path d="M400 205V1425 M790 205V1425"/>
+<path d="M45 266H1555 M45 327H1555 M45 388H1555 M45 449H1555 M45 510H1555 M45 571H1555 M45 632H1555 M45 693H1555 M45 754H1555 M45 815H1555 M45 876H1555 M45 937H1555 M45 998H1555 M45 1059H1555 M45 1120H1555 M45 1181H1555 M45 1242H1555 M45 1303H1555 M45 1364H1555"/></g>
+<g font-size="25" fill="#142f46">
+<g fill="#126587" font-weight="bold"><text x="75" y="244">RFID RC522</text><text x="75" y="732">Ultrasónico HC-SR04</text><text x="75" y="976">Servo SG90</text><text x="75" y="1159">Bluetooth HC-05</text></g>
+<text x="420" y="244">3.3V</text><text x="810" y="244">Arduino 3.3V</text>
+<text x="420" y="305">GND</text><text x="810" y="305">GND común</text>
+<text x="420" y="366">SDA / SS</text><text x="810" y="366">D6 con adaptación de señal a 3,3 V</text>
+<text x="420" y="427">RST</text><text x="810" y="427">D7 con adaptación de señal a 3,3 V</text>
+<text x="420" y="488">MOSI</text><text x="810" y="488">D11 con adaptación de señal a 3,3 V</text>
+<text x="420" y="549">MISO</text><text x="810" y="549">Arduino D12</text>
+<text x="420" y="610">SCK</text><text x="810" y="610">D13 con adaptación de señal a 3,3 V</text>
+<text x="420" y="671">IRQ</text><text x="810" y="671">Sin conectar</text>
+<text x="420" y="732">VCC</text><text x="810" y="732">Arduino 5V</text>
+<text x="420" y="793">GND</text><text x="810" y="793">GND común</text>
+<text x="420" y="854">TRIG</text><text x="810" y="854">Arduino D2</text>
+<text x="420" y="915">ECHO</text><text x="810" y="915">Arduino D3</text>
+<text x="420" y="976">Señal naranja / amarillo</text><text x="810" y="976">Arduino D5</text>
+<text x="420" y="1037">Rojo</text><text x="810" y="1037">Fuente de 5 V adecuada para servo</text>
+<text x="420" y="1098">Marrón / negro</text><text x="810" y="1098">GND común de la fuente y Arduino</text>
+<text x="420" y="1159">VCC de placa marcada 3,6–6 V</text><text x="810" y="1159">Arduino 5V</text>
+<text x="420" y="1220">GND</text><text x="810" y="1220">GND común</text>
+<text x="420" y="1281">TXD</text><text x="810" y="1281">Arduino A0</text>
+<text x="420" y="1342">RXD</text><text x="810" y="1342">Arduino A1 mediante divisor de resistencias</text>
+<text x="420" y="1403">STATE / EN</text><text x="810" y="1403">Sin conectar</text>
+</g>
+<text x="60" y="1482" font-size="27" font-weight="bold">Divisor para RXD del HC-05</text>
+<text x="60" y="1525" font-size="24">Usa tres resistencias de 1 kΩ conectadas así:</text>
+<g font-family="Consolas, monospace" font-size="25" fill="#183850"><text x="65" y="1572">Arduino A1 ──[1 kΩ]──●──[1 kΩ]──[1 kΩ]── GND</text><text x="65" y="1608">                      └────────── RXD del HC-05</text></g>
+<text x="60" y="1660" font-size="22">Une todas las tierras GND. El módulo HC-05 y el programa deben estar a 9600 baudios.</text>
+<text x="60" y="1697" font-size="21">RC522: adapta las salidas de 5 V del Uno salvo que tu placa ya incorpore esa protección.</text>
+</g></svg>
