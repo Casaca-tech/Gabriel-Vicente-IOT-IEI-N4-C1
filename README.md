@@ -5,6 +5,5 @@ en este repositorio se encuentra el
 el APK
 y el .zip de el proyecto 
 
-igualmente queda aqui el link de el video de el sitema funcionando
-https://drive.google.com/drive/folders/1lTWr9TeKyHm_d2_SLBdWM3MO4x1Cw61e?usp=sharing
-https://drive.google.com/drive/folders/1lTWr9TeKyHm_d2_SLBdWM3MO4x1Cw61e?usp=sharing
+igualmente queda aqui el link de carpeta compartida publica de el sistema funcionando
+https://drive.google.com/drive/folders/18KLlxCPL12VylUMF-Nzfz2USpaIPcwSJ?usp=sharing
